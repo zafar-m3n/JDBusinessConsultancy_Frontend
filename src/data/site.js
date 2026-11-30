@@ -12,11 +12,10 @@ export const site = {
   whatsapp: '94768099608', // Sri Lanka number, international format without "+"
   email: 'jony.d@jdbusinessconsultancy.com',
   hours: 'Mon – Fri · 8:30 AM – 5:30 PM (Sri Lanka time)',
-  // PLACEHOLDER: social profile links to be added
   socials: {
-    facebook: '#',
-    instagram: '#',
-    linkedin: '#',
+    facebook: 'https://www.facebook.com/people/JD-Business-Consultancy/61596976113987/',
+    instagram: 'https://www.instagram.com/jdbusinessconsultancy',
+    linkedin: 'https://www.linkedin.com/company/jd-business-consultancy',
   },
 };
 

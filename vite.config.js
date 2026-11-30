@@ -14,7 +14,7 @@ import { defineConfig } from 'vite'
 const siteUrl = (
   process.env.SITE_URL ||
   (process.env.VERCEL_PROJECT_PRODUCTION_URL && `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`) ||
-  'https://jdbusinessconsultancy.com'
+  'https://www.jdbusinessconsultancy.com'
 ).replace(/\/+$/, '')
 process.env.VITE_SITE_URL = siteUrl
 

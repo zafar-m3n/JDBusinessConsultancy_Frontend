@@ -32,7 +32,9 @@ export default function Footer() {
               <li key={label}>
                 <a
                   href={href}
-                  aria-label={label}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${label} (opens in a new tab)`}
                   className="rim grid size-10 place-items-center rounded-full bg-white text-silver-200 transition-colors hover:text-accent-600"
                 >
                   <Icon className="size-4" />

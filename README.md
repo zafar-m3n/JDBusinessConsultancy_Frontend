@@ -10,7 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://jdbusinessconsultancy.com">jdbusinessconsultancy.com</a>
+  <a href="https://www.jdbusinessconsultancy.com">jdbusinessconsultancy.com</a> ·
+  <a href="https://www.linkedin.com/company/jd-business-consultancy">LinkedIn</a> ·
+  <a href="https://www.instagram.com/jdbusinessconsultancy">Instagram</a> ·
+  <a href="https://www.facebook.com/people/JD-Business-Consultancy/61596976113987/">Facebook</a>
 </p>
 
 ---
@@ -59,7 +62,9 @@ Registration is offered in three packages (**Essential**, **Business** and **Com
 
 ## Get in touch
 
-The first consultation is free. Visit **[jdbusinessconsultancy.com](https://jdbusinessconsultancy.com)** to book a consultation or chat with us on WhatsApp.
+The first consultation is free. Visit **[jdbusinessconsultancy.com](https://www.jdbusinessconsultancy.com)** to book a consultation or chat with us on WhatsApp.
+
+Follow us on [LinkedIn](https://www.linkedin.com/company/jd-business-consultancy), [Instagram](https://www.instagram.com/jdbusinessconsultancy) and [Facebook](https://www.facebook.com/people/JD-Business-Consultancy/61596976113987/).
 
 ---
 
