@@ -13,7 +13,7 @@ export const site = {
   email: 'jony.d@jdbusinessconsultancy.com',
   hours: 'Mon – Fri · 8:30 AM – 5:30 PM (Sri Lanka time)',
   socials: {
-    facebook: 'https://www.facebook.com/people/JD-Business-Consultancy/61596976113987/',
+    facebook: 'https://www.facebook.com/jdbusinessconsultancyofficial',
     instagram: 'https://www.instagram.com/jdbusinessconsultancy',
     linkedin: 'https://www.linkedin.com/company/jd-business-consultancy',
   },
