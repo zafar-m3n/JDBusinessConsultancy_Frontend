@@ -379,7 +379,7 @@ function WhyBento() {
           </Reveal>
           <Reveal delay={0.1} className={`${tile} md:col-span-3 lg:col-span-3`}>
             <p className="font-display text-3xl font-light text-silver-50">Qualified and experienced.</p>
-            <p className="mt-3 text-silver-400">An MBA and nearly ten years' experience behind every piece of advice.</p>
+            <p className="mt-3 text-silver-400">Six years of hands-on operations and management experience behind every piece of advice.</p>
           </Reveal>
           <Reveal delay={0.15} className={`${tile} md:col-span-3 lg:col-span-4`}>
             <p className="font-display text-3xl font-light text-silver-50">One partner.</p>

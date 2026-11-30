@@ -3,8 +3,8 @@
 export const founder = {
   name: 'Jony Dewson',
   role: 'Director',
-  credentials: "MBA · Bachelor's in Business Management · Nearly 10 years' experience",
-  bio: "Jony holds a Master of Business Administration and a bachelor's degree in business management, and has spent nearly ten years helping businesses get set up, stay compliant and grow. He founded JD Business Consultancy to give Sri Lankan entrepreneurs the kind of clear, honest advice usually reserved for large companies, and works with every client personally, from first registration through to growth planning.",
+  credentials: "HND in Business Administration & Management · 6 years' experience",
+  bio: "Jony holds a Higher National Diploma in Business Administration and Management and has spent six years in operations and management roles, keeping businesses organised, compliant and growing. He founded JD Business Consultancy to give Sri Lankan entrepreneurs the kind of clear, honest advice usually reserved for large companies, and works with every client personally, from first registration through to growth planning.",
   note: [
     'Starting a business is exciting. The paperwork, the tax rules and the legal questions usually are not.',
     'I started JD Business Consultancy so founders could hand those things to people they trust, and get back to building. We keep our pricing clear, our advice plain and our promises realistic.',
